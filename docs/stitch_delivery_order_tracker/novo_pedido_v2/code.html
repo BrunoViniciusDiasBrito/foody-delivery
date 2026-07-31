@@ -9,7 +9,6 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -110,92 +109,88 @@
         }
     </style>
 </head>
-<body class="bg-background text-on-background font-body-md min-h-screen flex">
+<body class="bg-background text-on-background font-body-md antialiased flex h-screen overflow-hidden">
 <!-- SideNavBar (Desktop) -->
-<nav class="hidden md:flex flex-col h-screen w-64 fixed left-0 top-0 py-base gap-2 bg-surface-container-low dark:bg-surface-container-high z-40">
-<!-- Brand/Header -->
-<div class="px-6 py-4 flex items-center gap-3 mb-4">
+<nav class="bg-surface shadow-sm h-screen w-64 fixed left-0 top-0 hidden md:flex flex-col z-40 border-r border-surface-container-high">
+<div class="flex flex-col h-full py-6 px-4 gap-4">
+<!-- Brand / Header -->
+<div class="mb-8 px-2 flex items-center gap-3">
 <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0">
-<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="material-symbols-outlined icon-fill" data-icon="local_shipping">local_shipping</span>
 </div>
 <div>
-<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed truncate">Dispatch Hub</h1>
-<p class="font-label-sm text-label-sm text-on-surface-variant truncate">Terminal A-12</p>
+<h1 class="text-headline-md font-headline-md font-bold text-primary truncate">Dispatch Hub</h1>
+<p class="text-label-sm font-label-sm text-on-surface-variant truncate">Logistics Management</p>
 </div>
 </div>
 <!-- Navigation Links -->
-<div class="flex flex-col gap-1 flex-grow overflow-y-auto">
+<div class="flex flex-col gap-2 flex-1">
 <!-- Inactive -->
-<a class="flex items-center gap-4 text-on-secondary-container p-3 mx-2 rounded-lg hover:bg-secondary-container dark:hover:bg-secondary transition-all duration-200 hover:translate-x-1" href="#">
+<a class="flex items-center gap-3 px-4 py-3 text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors rounded-lg" href="#">
 <span class="material-symbols-outlined" data-icon="list_alt">list_alt</span>
-<span class="font-label-md text-label-md">All Orders</span>
+<span class="text-label-md font-label-md">All Orders</span>
 </a>
 <!-- Active -->
-<a class="flex items-center gap-4 bg-primary-container text-on-primary-container rounded-lg p-3 mx-2 transition-all duration-200 hover:translate-x-1" href="#">
+<a class="flex items-center gap-3 px-4 py-3 text-primary bg-primary-fixed-dim/20 rounded-lg font-bold scale-95 transition-transform duration-150" href="#">
 <span class="material-symbols-outlined icon-fill" data-icon="add_box" data-weight="fill">add_box</span>
-<span class="font-label-md text-label-md font-bold">New Order</span>
+<span class="text-label-md font-label-md">New Order</span>
 </a>
 </div>
-<!-- CTA & Footer -->
-<div class="mt-auto px-4 pb-4 flex flex-col gap-2">
-<button class="w-full bg-primary text-on-primary py-2 px-4 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-surface-tint transition-colors">
-<span class="material-symbols-outlined text-sm">support_agent</span> Support
-            </button>
-<div class="border-t border-surface-variant pt-2 mt-2">
-<a class="flex items-center gap-4 text-on-secondary-container p-3 rounded-lg hover:bg-secondary-container transition-all duration-200" href="#">
-<span class="material-symbols-outlined" data-icon="help">help</span>
-<span class="font-label-md text-label-md">Help</span>
-</a>
-<a class="flex items-center gap-4 text-on-secondary-container p-3 rounded-lg hover:bg-secondary-container transition-all duration-200" href="#">
-<span class="material-symbols-outlined" data-icon="logout">logout</span>
-<span class="font-label-md text-label-md">Logout</span>
-</a>
+<!-- User Profile (Bottom) -->
+<div class="mt-auto pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-3 px-2 py-2 rounded-lg hover:bg-surface-container-lowest transition-colors cursor-pointer">
+<img alt="User profile photo" class="w-10 h-10 rounded-full object-cover bg-surface-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuev9845AWBnbqzx5hr7Xw3Pp_o_2bhQ2Iw7m6zA0u3WhtdCX6UyNq2UMTfTilE8M-iVRX0PV8JxoI2Q-VX6Z4TNayD4rQut8fMDjiAo-HRupKNex9_jNNE66jZJJzzSCklv01hMhue8vIy3j2DAjt-8sguqR7nFAL-7n374gVDHswcCs8GV9gmptQNUhV8PQj4OFC26eIUjpg0ay-KI2CaIBk1m9TBOJ0qCjdDsGn5DAasy-JAi29"/>
+<div>
+<p class="text-label-md font-label-md text-on-surface">Admin User</p>
+<p class="text-label-sm font-label-sm text-secondary">Dispatcher</p>
+</div>
+</div>
 </div>
 </div>
 </nav>
 <!-- Main Content Area -->
-<main class="w-full md:pl-64 flex flex-col min-h-screen">
+<main class="flex-1 flex flex-col h-screen overflow-y-auto w-full md:ml-64 relative bg-background">
 <!-- Mobile Header (Visible only on mobile) -->
-<header class="md:hidden w-full h-16 bg-surface-lowest shadow-sm flex justify-between items-center px-margin-mobile z-30 sticky top-0 bg-surface">
+<header class="md:hidden w-full h-16 bg-surface shadow-sm flex justify-between items-center px-margin-mobile z-30 sticky top-0 border-b border-surface-container-high">
 <div class="flex items-center gap-2">
 <div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
 <span class="material-symbols-outlined text-sm" data-icon="local_shipping">local_shipping</span>
 </div>
-<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">SwiftLogistics</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">Dispatch Hub</span>
 </div>
 <button class="p-2 text-on-surface-variant">
 <span class="material-symbols-outlined">menu</span>
 </button>
 </header>
 <!-- Page Content -->
-<div class="flex-grow p-margin-mobile md:p-margin-desktop w-full max-w-container-max mx-auto">
+<div class="p-margin-mobile md:p-margin-desktop max-w-container-max mx-auto w-full flex-1">
 <div class="mb-8">
 <h2 class="font-display-lg text-display-lg md:text-[48px] text-[32px] text-on-background mb-2">Criar Novo Pedido</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant">Insira os detalhes para iniciar uma nova entrega.</p>
 </div>
 <!-- Form Container -->
-<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(45,52,70,0.05)] p-6 md:p-8 max-w-3xl">
+<div class="bg-surface rounded-xl shadow-sm border border-surface-variant p-6 md:p-8 max-w-3xl">
 <form action="#" class="space-y-6" method="POST">
 <!-- Customer Name -->
 <div>
 <label class="block font-label-md text-label-md text-on-surface mb-2" for="customer_name">Nome do Cliente</label>
-<input class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background placeholder:text-on-surface-variant/50" id="customer_name" name="customer_name" placeholder="Ex: Maria Silva" type="text"/>
+<input class="w-full px-4 py-3 rounded-lg border border-surface-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background placeholder:text-on-surface-variant/50" id="customer_name" name="customer_name" placeholder="Ex: Maria Silva" type="text"/>
 </div>
 <!-- Delivery Address -->
 <div>
 <label class="block font-label-md text-label-md text-on-surface mb-2" for="delivery_address">Endereço de Entrega</label>
-<textarea class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background placeholder:text-on-surface-variant/50 resize-none" id="delivery_address" name="delivery_address" placeholder="Rua, Número, Bairro, Cidade - Estado, CEP" rows="3"></textarea>
+<textarea class="w-full px-4 py-3 rounded-lg border border-surface-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background placeholder:text-on-surface-variant/50 resize-none" id="delivery_address" name="delivery_address" placeholder="Rua, Número, Bairro, Cidade - Estado, CEP" rows="3"></textarea>
 </div>
 <!-- Order Items -->
 <div>
 <label class="block font-label-md text-label-md text-on-surface mb-2" for="order_items">Itens do Pedido (separados por vírgula)</label>
-<input class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background placeholder:text-on-surface-variant/50" id="order_items" name="order_items" placeholder="Ex: 2x Caixa P, 1x Pacote M" type="text"/>
+<input class="w-full px-4 py-3 rounded-lg border border-surface-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background placeholder:text-on-surface-variant/50" id="order_items" name="order_items" placeholder="Ex: 2x Caixa P, 1x Pacote M" type="text"/>
 </div>
 <!-- Initial Status -->
 <div>
 <label class="block font-label-md text-label-md text-on-surface mb-2" for="initial_status">Status Inicial</label>
 <div class="relative">
-<select class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background appearance-none cursor-pointer" id="initial_status" name="initial_status">
+<select class="w-full px-4 py-3 rounded-lg border border-surface-variant bg-surface focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none font-body-md text-on-background appearance-none cursor-pointer" id="initial_status" name="initial_status">
 <option value="pending">Pendente (Aguardando Coleta)</option>
 <option value="processing">Em Processamento</option>
 <option value="dispatched">Despachado</option>
@@ -209,10 +204,10 @@
 <div class="w-full h-px bg-surface-variant my-8"></div>
 <!-- Actions -->
 <div class="flex flex-col sm:flex-row justify-end gap-4 pt-2">
-<button class="px-6 py-3 rounded-lg border border-secondary text-secondary font-label-md text-label-md hover:bg-secondary-container/50 transition-colors bg-transparent" type="button">
+<button class="px-6 py-3 rounded-lg border border-outline bg-transparent text-secondary font-label-md text-label-md hover:bg-surface-container-low transition-colors" type="button">
                             Cancelar
                         </button>
-<button class="px-6 py-3 rounded-lg bg-primary-container text-on-primary-container font-label-md text-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors shadow-[0px_8px_24px_rgba(255,90,95,0.15)] flex items-center justify-center gap-2" type="submit">
+<button class="px-6 py-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-[0_4px_16px_rgba(255,90,95,0.2)] hover:bg-on-primary-fixed hover:shadow-lg transition-all active:scale-[0.98] flex items-center justify-center gap-2" type="submit">
 <span class="material-symbols-outlined" data-icon="add_task">add_task</span>
                             Criar Pedido
                         </button>
