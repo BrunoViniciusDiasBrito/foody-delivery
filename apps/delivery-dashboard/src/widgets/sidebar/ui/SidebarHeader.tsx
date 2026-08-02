@@ -1,0 +1,13 @@
+export const SidebarHeader = () => {
+  return (
+    <div className="mb-8 px-2 flex items-center gap-3">
+      <div className="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+        <span className="material-symbols-outlined icon-fill">local_shipping</span>
+      </div>
+      <div>
+        <h1 className="text-headline-md font-headline-md font-bold text-primary">Dispatch Hub</h1>
+        <p className="text-label-sm font-label-sm text-on-surface-variant">Logistics Management</p>
+      </div>
+    </div>
+  )
+}

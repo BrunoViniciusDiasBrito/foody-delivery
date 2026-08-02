@@ -1,0 +1,15 @@
+@utility text-body-lg {
+
+    font-size:18px;
+
+    line-height:28px;
+
+    font-weight:400;
+
+}
+
+@utility text-label-sm {
+
+    font-size:12px;
+
+}
