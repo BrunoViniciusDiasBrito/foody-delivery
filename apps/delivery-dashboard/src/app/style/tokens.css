@@ -1,0 +1,32 @@
+@theme {
+
+  --color-primary: #b52330;
+  --color-secondary: #586062;
+
+  --color-background: #f8f9fa;
+
+  --color-surface: #f8f9fa;
+
+  --color-error: #ba1a1a;
+
+}
+
+@theme {
+
+  --radius: .25rem;
+
+  --radius-lg: .5rem;
+
+  --radius-xl: .75rem;
+
+}
+
+@theme {
+
+  --spacing-base: 8px;
+
+  --spacing-gutter: 24px;
+
+  --spacing-margin-mobile:16px;
+
+}
