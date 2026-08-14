@@ -2,6 +2,7 @@ import { createBrowserRouter } from 'react-router';
 import { RootLayout } from '../layouts';
 import { PRIVATE, PUBLIC } from './constants';
 import { NotFound } from './NotFound';
+import { NotAuthorized } from './NotAuthorized';
 
 export const router = createBrowserRouter([
   {
@@ -10,8 +11,12 @@ export const router = createBrowserRouter([
       ...PUBLIC,
       ...PRIVATE,
       {
+        path: "/403",
+        element: <NotAuthorized />
+      },
+      {
         path: '*',
-        element: <NotFound />
+        element: <NotFound />,
       }
     ]
   }

@@ -5,7 +5,7 @@ export const SidebarHeader = () => {
         <span className="material-symbols-outlined icon-fill">local_shipping</span>
       </div>
       <div>
-        <h1 className="text-headline-md font-headline-md font-bold text-primary">Dispatch Hub</h1>
+        <h1 className="text-headline-md font-headline-md font-bold text-primary">Foody Delivery</h1>
         <p className="text-label-sm font-label-sm text-on-surface-variant">Logistics Management</p>
       </div>
     </div>

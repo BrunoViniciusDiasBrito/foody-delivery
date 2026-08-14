@@ -1,5 +1,5 @@
 type Props = {
-  acronym: string
+  acronym: string | undefined
 }
 
 export const Avatar = ({ acronym }: Props) => {

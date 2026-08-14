@@ -1,6 +1,6 @@
-import { useUser } from './hooks/useUSer';
 import { Roles } from './roles.enum';
+import type { User } from './types/user.type';
 export {
-  useUser,
-  Roles
+  Roles,
+  type User
 }

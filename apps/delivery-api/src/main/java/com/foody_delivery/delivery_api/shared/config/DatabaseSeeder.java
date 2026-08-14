@@ -26,7 +26,7 @@ public class DatabaseSeeder implements CommandLineRunner {
 
             // Instancie a sua entidade User. Ajuste os métodos/construtor conforme seu código.
             User testUser = new User();
-            testUser.setName("Administrador Teste");
+            testUser.setName("Foody-Admin");
             testUser.setEmail(emailTeste);
             testUser.setRole("ADMIN");
 

@@ -1,5 +1,9 @@
-import { DashboardPage } from './Dashboard/ui/DashboardPage';
+import { NewOrderPage } from './NewOrder/ui/NewOrderPage';
+import { OrderPage } from './Order/ui/OrderPage';
+import { SignIn } from './SignIn/SignIn';
 
 export {
-  DashboardPage
+  OrderPage,
+  SignIn,
+  NewOrderPage
 }

@@ -1,10 +1,9 @@
 package com.foody_delivery.delivery_api.client.dto;
 
-import com.foody_delivery.delivery_api.client.entity.Address;
-
-public record CreateClientRequest(
-        String name,
+public record ClientResponse(
+        Long id,
         String clientCode,
-        Address address
+        String name,
+        AddressResponse address
 ) {
 }

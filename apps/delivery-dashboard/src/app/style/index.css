@@ -51,6 +51,7 @@
   --color-on-tertiary-container: #002e55;
   --color-on-secondary-fixed-variant: #41484a;
   --color-on-secondary-container: #5d6466;
+  --color-success: limegreen;
 
   /* Border Radius */
   --radius-DEFAULT: 0.25rem;
@@ -114,3 +115,11 @@
   --text-body-lg--font-weight: 400;
 }
 
+.Toastify__progress-bar {
+  background: var(--color-success) !important;
+}
+
+/* Ou para um tipo específico de toast */
+.Toastify__progress-bar--error {
+  background: var(--color-primary) !important;
+}

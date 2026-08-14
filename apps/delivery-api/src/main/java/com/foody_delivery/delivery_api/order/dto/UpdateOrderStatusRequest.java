@@ -1,4 +1,8 @@
 package com.foody_delivery.delivery_api.order.dto;
 
-public record UpdateOrderStatusRequest() {
+import com.foody_delivery.delivery_api.order.entity.OrderStatus;
+
+public record UpdateOrderStatusRequest(
+        OrderStatus status
+) {
 }

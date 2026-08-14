@@ -5,7 +5,7 @@ export function PrivateGuard () {
   const { isAuthenticated } = useAuth()
 
   if (isAuthenticated) {
-    return <Navigate to='/' replace />
+    return <Navigate to='/Entrar' replace />
   }
 
   return <Outlet />

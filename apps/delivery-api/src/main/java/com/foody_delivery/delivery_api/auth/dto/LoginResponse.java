@@ -1,7 +1,12 @@
 package com.foody_delivery.delivery_api.auth.dto;
 
-public record LoginRequest(
+import java.util.UUID;
+
+public record LoginResponse(
+        UUID id,
         String email,
-        String password
+        String token,
+        String role,
+        String name
 ) {
 }
