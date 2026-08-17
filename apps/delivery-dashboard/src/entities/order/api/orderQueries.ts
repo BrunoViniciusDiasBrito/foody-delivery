@@ -15,6 +15,7 @@ export function useOrders () {
   })
 }
 
+
 export function useOrder (id: string = "") {
   return useQuery({
     queryKey: orderKeys.detail(id),

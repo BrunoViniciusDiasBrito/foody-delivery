@@ -1,7 +1,7 @@
 import { useAuth } from '../hooks/useAuth'
 
 export const LoginForm = () => {
-  const { handleSubmit, register, visibility, typeHandler, formHandler, errors } = useAuth()
+  const { handleSubmit, register, visibility, typeHandler, formHandler, errors, loading } = useAuth()
   return (
     <form className="space-y-5" onSubmit={handleSubmit((data) => formHandler(data))}>
       <div className="relative">
@@ -23,10 +23,13 @@ export const LoginForm = () => {
           {errors.password && <span className='absolute right-3 text-sm text-error' style={{ bottom: "-40px" }}>Campo obrigatório! {errors.password.message}</span>}
         </div>
       </div>
-      <div className="pt-6">
-        <button className="w-full bg-primary-container hover:bg-primary-container text-white font-label-md text-label-md py-3 px-4 rounded-lg shadow-[0px_8px_24px_rgba(255,90,95,0.15)] hover:shadow-lg transition-all duration-200 transform active:scale-95">
-          Entrar
-        </button>
+      <div className="pt-6 text-center">
+        {loading ? (<span className={"material-symbols-outlined animate-spin"}>{"progress_activity"}</span>) : (
+          <button className="w-full bg-primary-container hover:bg-primary-container text-white font-label-md text-label-md py-3 px-4 rounded-lg shadow-[0px_8px_24px_rgba(255,90,95,0.15)] hover:shadow-lg transition-all duration-200 transform active:scale-95">
+            Entrar
+          </button>
+        )}
+
       </div>
     </form>
   )

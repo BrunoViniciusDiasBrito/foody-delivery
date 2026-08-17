@@ -22,6 +22,7 @@ api.interceptors.response.use(
   (response) => response,
 
   (error) => {
+    console.log(error)
     if (error.code === "ERR_NETWORK") {
       toast(error.message, {
         type: 'error'

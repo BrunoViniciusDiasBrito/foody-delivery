@@ -9,6 +9,7 @@ import { toast } from 'react-toastify'
 
 export const useAuth = () => {
   const [visibility, setVisibility] = useState(false)
+  const [loading, setLoading] = useState(false)
 
   const {
     accessToken: token,
@@ -29,6 +30,7 @@ export const useAuth = () => {
   }
 
   const formHandler = (data: FieldValues) => {
+    setLoading(true)
     loginApi(data.email, data.password).then((res) => {
       const token: string = res?.token
       const user: Omit<User, "token"> = {
@@ -44,6 +46,8 @@ export const useAuth = () => {
       toast(error, {
         type: 'error'
       });
+    }).finally(() => {
+      setLoading(false)
     })
   }
 
@@ -57,6 +61,7 @@ export const useAuth = () => {
     errors,
     visibility,
     typeHandler,
-    formHandler
+    formHandler,
+    loading
   }
 }
